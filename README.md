@@ -53,3 +53,6 @@ Para testar a estabilidade das funções e da API, abra o terminal na pasta raiz
 ```bash
 pytest test_main.py
 ```
+
+**SE CONSTAR ERROS RELACIONADOS A EXPIRAÇÃO DE CHAVE (429), SERÁ NECESSÁRIO CRIAR UMA OU UTILIZAR UMA EXISTENTE E CREDITADA PARA USO DA IA**
+https://aistudio.google.com/u/1/api-keys
